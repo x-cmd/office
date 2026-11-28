@@ -1,11 +1,11 @@
 ---
-title: 模板能力全景
+title： 模板能力全景
 template: deck
 theme: black
 transition: fade
 cover:
-  title: 模板能力全景
-  subtitle: 一份 markdown 能做的事,一页一页摊开给你看
+  title： 模板能力全景
+  subtitle： 一份 markdown 能做的事，一页一页摊开给你看
   author: x-cmd
   date: 2026-11-25
   tag: reveal.js as a service
@@ -15,7 +15,7 @@ cover:
 
 <!-- .slide: data-layout="statement" -->
 
-**能住进仓库,能住进 issue,能住进 URL。**
+**能住进仓库，能住进 issue，能住进 URL。**
 
 --
 
@@ -23,7 +23,7 @@ cover:
 
 # 0
 
-次安装。一个链接,就是一场演讲。
+次安装。一个链接，就是一场演讲。
 
 ---
 
@@ -31,9 +31,9 @@ cover:
 
 # 它是什么
 
-- 一份 **markdown** 就是一份 deck:标题、段落、列表、表格、代码,原样写
-- 一个 **链接** 就是一场演讲:浏览器打开就讲,不装任何东西
-- 服务端只出**壳**;幻灯片在**你的浏览器**里渲染(reveal.js)
+- 一份 **markdown** 就是一份 deck：标题、段落、列表、表格、代码，原样写
+- 一个 **链接** 就是一场演讲：浏览器打开就讲，不装任何东西
+- 服务端只出**壳**；幻灯片在**你的浏览器**里渲染(reveal.js)
 
 ```text
 /ppt?url=<markdown 链接>
@@ -45,17 +45,17 @@ cover:
 
 # 一 · 源
 
-三种住法,一个入口。
+三种住法，一个入口。
 
 --
 
 <!-- .slide: data-layout="two-col" -->
 
-# 三种源,一个入口
+# 三种源，一个入口
 
 - **仓库文件** —— 整个 markdown 就是 deck
 - **issue / PR / release** —— 扫正文与评论里的 `x-cmd/ppt` 围栏块
-- **URL 直传** —— `?content=` 一段原文,应急两页
+- **URL 直传** —— `?content=` 一段原文，应急两页
 
 ```text
 /ppt?url=<markdown 链接>
@@ -66,7 +66,7 @@ cover:
 
 <!-- .slide: data-layout="quote" -->
 
-> 内容住在仓库里,链接只是它的门。
+> 内容住在仓库里，链接只是它的门。
 
 ---
 
@@ -74,7 +74,7 @@ cover:
 
 # 二 · 结构
 
-横向是系列,纵向是页。
+横向是系列，纵向是页。
 
 --
 
@@ -82,12 +82,12 @@ cover:
 
 # 两个维度
 
-`---` 横向分页(换主题),`--` 纵向分页(同一主题的第二页)。
+`---` 横向分页(换主题)，`--` 纵向分页(同一主题的第二页)。
 
-所以一份 deck 天然长这样:
+所以一份 deck 天然长这样：
 
-- **系列首屏**:钩子 + 一句摘要(`section` 版式)
-- **系列详情**:该系列的每一页(`--` 接在后面)
+- **系列首屏**：钩子 + 一句摘要(`section` 版式)
+- **系列详情**：该系列的每一页(`--` 接在后面)
 
 ```text
 ---            ← 新系列
@@ -104,7 +104,7 @@ cover:
 
 # 2×
 
-两个维度,两种讲法:横向换章,纵向推进。
+两个维度，两种讲法：横向换章，纵向推进。
 
 ---
 
@@ -112,30 +112,30 @@ cover:
 
 # 三 · 图
 
-数据图与结构图,都是内联矢量。
+数据图与结构图，都是内联矢量。
 
 --
 
 <!-- .slide: data-layout="two-col" -->
 
-# 数据图:围栏里写参数
+# 数据图：围栏里写参数
 
-- **图型**:pie / bar / hbar / line / area / radar / sankey / gauge …
-- **结构图**:seq / arch2 / erd / lifecycle / kanban / gitgraph …
+- **图型**：pie / bar / hbar / line / area / radar / sankey / gauge …
+- **结构图**：seq / arch2 / erd / lifecycle / kanban / gitgraph …
 
-渲染成原生 SVG —— 放大不糊,还能点进 explore 改参数。
+渲染成原生 SVG —— 放大不糊，还能点进 explore 改参数。
 
 ```draw
-type=bar&labels=一月,二月,三月&values=12,19,14&w=340&h=340
+type=bar&labels=一月，二月，三月&values=12,19,14&w=340&h=340
 ```
 
 --
 
 <!-- .slide: data-layout="two-col" -->
 
-# 结构图:同一套语法
+# 结构图：同一套语法
 
-`draw/seq` 走自己的端点,参数一样是查询串:
+`draw/seq` 走自己的端点，参数一样是查询串：
 
 ```draw/seq
 n=u;fe;浏览器&n=api;be;API&e=u;api;GET /draw
@@ -147,7 +147,7 @@ n=u;fe;浏览器&n=api;be;API&e=u;api;GET /draw
 
 # 四 · 排版
 
-代码、表格、清单、引用,都是原生的。
+代码、表格、清单、引用，都是原生的。
 
 --
 
@@ -155,10 +155,10 @@ n=u;fe;浏览器&n=api;be;API&e=u;api;GET /draw
 
 # 代码逐行聚焦
 
-围栏信息串写步进:
+围栏信息串写步进：
 
-- `[1|3-5]` —— 第 1 行起编号,聚焦 3–5 行
-- 高亮插件负责着色,reveal 原生的行号表负责排版
+- `[1|3-5]` —— 第 1 行起编号，聚焦 3–5 行
+- 高亮插件负责着色，reveal 原生的行号表负责排版
 
 ```js [1|2-3]
 const deck = await fetch(markdown);
@@ -192,9 +192,9 @@ render(deck);
 
 # 封面图与讲台同源
 
-封面图不是截图,是**同一套排版引擎**另画一遍:配色走 `palette:` 机制,
-几何装饰与页面外框走同一份数值 —— 所以 issue 里嵌的那张图,和点开之后
-看到的那一页,是同一副样子。
+封面图不是截图，是**同一套排版引擎**另画一遍：配色走 `palette:` 机制，
+几何装饰与页面外框走同一份数值 —— 所以 issue 里嵌的那张图，和点开之后
+看到的那一页，是同一副样子。
 
 | | 讲台 | 封面图 |
 |---|---|---|
@@ -208,7 +208,7 @@ render(deck);
 
 # 封面图有四种样式
 
-同一份 deck,四种海报:信息卡 / 章节大纲 / 思维导图 / 关键页网格。
+同一份 deck，四种海报：信息卡 / 章节大纲 / 思维导图 / 关键页网格。
 
 ```text
 cover.svg?mode=info|chapters|mindmap|pages
