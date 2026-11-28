@@ -1,11 +1,11 @@
 ---
-title： 模板能力全景
+title: 模板能力全景
 template: deck
 theme: black
 transition: fade
 cover:
-  title： 模板能力全景
-  subtitle： 一份 markdown 能做的事，一页一页摊开给你看
+  title: 模板能力全景
+  subtitle: 一份 markdown 能做的事，一页一页摊开给你看
   author: x-cmd
   date: 2026-11-25
   tag: reveal.js as a service
@@ -126,7 +126,7 @@ cover:
 渲染成原生 SVG —— 放大不糊，还能点进 explore 改参数。
 
 ```draw
-type=bar&labels=一月，二月，三月&values=12,19,14&w=340&h=340
+type=bar&labels=一月,二月,三月&values=12,19,14&w=340&h=340
 ```
 
 --
