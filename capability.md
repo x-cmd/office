@@ -11,6 +11,7 @@ cover:
   tag: reveal.js as a service
   qr: https://github.com/x-cmd/ppt
   background: aurora-blue
+  photo: /ppt/assets/img/hero.svg
 ---
 
 <!-- .slide: data-layout="statement" -->
@@ -41,7 +42,7 @@ cover:
 
 ---
 
-<!-- .slide: data-layout="section" data-background-color="#101728" -->
+<!-- .slide: data-layout="section" data-background-gradient="aurora-blue" -->
 
 # 一 · 源
 
@@ -70,7 +71,7 @@ cover:
 
 ---
 
-<!-- .slide: data-layout="section" data-background-color="#101728" -->
+<!-- .slide: data-layout="section" data-background-gradient="aurora-violet" -->
 
 # 二 · 结构
 
@@ -108,7 +109,7 @@ cover:
 
 ---
 
-<!-- .slide: data-layout="section" data-background-color="#101728" -->
+<!-- .slide: data-layout="section" data-background-gradient="aurora-ocean" -->
 
 # 三 · 图
 
@@ -143,7 +144,7 @@ n=u;fe;浏览器&n=api;be;API&e=u;api;GET /draw
 
 ---
 
-<!-- .slide: data-layout="section" data-background-color="#101728" -->
+<!-- .slide: data-layout="section" data-background-gradient="aurora-ember" -->
 
 # 四 · 排版
 
@@ -180,7 +181,7 @@ render(deck);
 
 ---
 
-<!-- .slide: data-layout="section" data-background-color="#101728" -->
+<!-- .slide: data-layout="section" data-background-gradient="aurora-forest" -->
 
 # 五 · 外观
 
@@ -213,6 +214,14 @@ render(deck);
 ```text
 cover.svg?mode=info|chapters|mindmap|pages
 ```
+
+---
+
+<!-- .slide: data-layout="image" data-background-image="/ppt/assets/img/looks.svg" -->
+
+# 八套 look
+
+一行 `look:` 换掉全部长相：配色、字体、装饰、页型。
 
 ---
 
